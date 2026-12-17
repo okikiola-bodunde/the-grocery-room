@@ -24,6 +24,10 @@ React + Vite landing page for The Grocery Room, a Nigerian raw foodstuff and gro
 
 Add standard TikTok share URLs in `src/data/packageVideos.js`. The matching package button will load the corresponding official TikTok player. Until a link is provided, the video area clearly asks for it.
 
+## Category photography
+
+Category images and their source links are managed in `src/data/categoryImages.js`. The current grain, oil, and spice photos are from Unsplash and are listed there with photographer credits. Replace the image URLs and alt text when using approved local product photography.
+
 ## Launch details to confirm
 
 Confirm the exact delivery areas and business delivery terms before launch. Package contents remain to be confirmed with each order. Replace the remote Unsplash photography with locally managed brand photography when available.

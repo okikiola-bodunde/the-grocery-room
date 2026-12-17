@@ -1,4 +1,5 @@
 import { business, whatsappLink } from '../data/business.js';
+import { categories } from '../data/categoryImages.js';
 
 const orderLink = whatsappLink('Hi The Grocery Room, I’d like to place an order.');
 
@@ -37,16 +38,15 @@ export function HeroSection() {
 }
 
 export function OfferSection() {
-  const categories = [
-    { tone: 'grain', symbol: '◌', index: '01 / PANTRY', title: 'Grains & staples', description: 'Rice, beans, garri, spaghetti and more.' },
-    { tone: 'oil', symbol: '◒', index: '02 / COOKING', title: 'Oils & essentials', description: 'Cooking oils and the everyday basics.' },
-    { tone: 'spice', symbol: '✳', index: '03 / FLAVOUR', title: 'Spices & more', description: 'The ingredients that bring meals to life.' },
-  ];
   return (
     <section className="intro section-wrap" id="shop">
       <div className="section-kicker">A simpler way to stock up</div>
       <div className="intro-grid"><h2>All the good<br />things <em>you need.</em></h2><div><p>Skip the market run. Shop everyday raw foodstuffs with The Grocery Room and spend more time on what matters to you.</p><a className="text-link burgundy-link" href={whatsappLink('Hi The Grocery Room, please share your available foodstuffs.')} target="_blank" rel="noreferrer">Ask us what’s available <span>↗</span></a></div></div>
-      <div className="category-grid">{categories.map((category) => <article className={`category-card ${category.tone}`} key={category.index}><div className="category-visual"><span className={`food-shape ${category.tone === 'grain' ? 'rice' : category.tone === 'oil' ? 'bottle' : 'pepper'}`}>{category.symbol}</span></div><div><span className="category-index">{category.index}</span><h3>{category.title}</h3><p>{category.description}</p></div><span className="category-arrow">↗</span></article>)}</div>
+      <div className="category-grid">{categories.map((category) => <article className={`category-card ${category.tone}`} key={category.index}>
+        <img className="category-photo" src={category.image} alt={category.imageAlt} loading="lazy" />
+        <div className="category-content"><span className="category-index">{category.index}</span><h3>{category.title}</h3><p>{category.description}</p></div>
+        <span className="category-arrow" aria-hidden="true">↗</span>
+      </article>)}</div>
     </section>
   );
 }

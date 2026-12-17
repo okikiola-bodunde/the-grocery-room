@@ -1,0 +1,32 @@
+export const categories = [
+  {
+    tone: 'grain',
+    index: '01 / PANTRY',
+    title: 'Grains & staples',
+    description: 'Rice, beans, garri, spaghetti and more.',
+    image: 'https://images.unsplash.com/photo-1709236550338-e2bcc3beee70?auto=format&fit=crop&fm=jpg&q=85&w=1000',
+    imageAlt: 'Sacks and bags of rice, beans, and other bulk grains at a market',
+    source: 'https://unsplash.com/photos/a-bunch-of-bags-filled-with-different-types-of-food-KlEQHVJ6yYY',
+    photographer: 'Bernd Dittrich',
+  },
+  {
+    tone: 'oil',
+    index: '02 / COOKING',
+    title: 'Oils & essentials',
+    description: 'Cooking oils and the everyday basics.',
+    image: 'https://images.unsplash.com/photo-1757801333068-d52a3e448cde?auto=format&fit=crop&fm=jpg&q=85&w=1000',
+    imageAlt: 'Bottles of groundnut cooking oil arranged on a grocery shelf',
+    source: 'https://unsplash.com/photos/four-bottles-of-conscious-food-groundnut-oil-iNSFdfuw__A',
+    photographer: 'Zoshua Colah',
+  },
+  {
+    tone: 'spice',
+    index: '03 / FLAVOUR',
+    title: 'Spices & more',
+    description: 'The ingredients that bring meals to life.',
+    image: 'https://images.unsplash.com/photo-1740501813766-067394db5b64?auto=format&fit=crop&fm=jpg&q=85&w=1000',
+    imageAlt: 'Colorful spices arranged in bowls at a market',
+    source: 'https://unsplash.com/photos/a-table-topped-with-bowls-filled-with-different-colored-spices-N7pbWwvFudw',
+    photographer: 'Eric Prouzet',
+  },
+];
