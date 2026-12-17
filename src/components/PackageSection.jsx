@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { business, whatsappLink } from '../data/business.js';
+import { whatsappLink } from '../data/business.js';
 import { getTikTokVideoId, packageVideos } from '../data/packageVideos.js';
 
 const packages = [
@@ -57,3 +57,4 @@ export default function PackageSection() {
     </section>
   );
 }
+

@@ -7,6 +7,7 @@ React + Vite landing page for The Grocery Room, a Nigerian raw foodstuff and gro
 - Install Node.js (LTS).
 - Run `npm install`.
 - Run `npm run dev` and open the local URL shown by Vite.
+- Run `npm run lint` for static checks.
 - Run `npm run build` to make the production site in `dist/`.
 - Run `npm run preview` to preview the production build locally.
 
@@ -26,3 +27,5 @@ Add standard TikTok share URLs in `src/data/packageVideos.js`. The matching pack
 ## Launch details to confirm
 
 Confirm the exact delivery areas and business delivery terms before launch. Package contents remain to be confirmed with each order. Replace the remote Unsplash photography with locally managed brand photography when available.
+
+
